@@ -1,5 +1,3 @@
-# Udacity Self-Driving Car Nanodegree Project Directory
-
 Listed below are all projects completed by Steven Eisinger for Udacity's Self-Driving Car Nanodegree program.
 
 ## Term 1
